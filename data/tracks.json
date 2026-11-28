@@ -138,6 +138,8 @@
     "location": "Hethereau",
     "length_km": 1.3,
     "turns": 10,
+    "laps": 2,
+    "reverse_laps": 2,
     "image": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/tracks/caltrop-lake-circuit.png"
   },
   {
