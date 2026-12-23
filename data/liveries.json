@@ -2050,5 +2050,114 @@
         ]
       }
     ]
+  },
+  {
+    "id": "yesteryear",
+    "categories": [
+      {
+        "category": "Livery",
+        "items": [
+          {
+            "id": "yesteryear-livery-stock",
+            "name": "Stock",
+            "default": true,
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/liveries/livery-generic-02.webp"
+          },
+          {
+            "id": "yesteryear-livery-turbo-linko-set",
+            "name": "Turbo Linko Set",
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/liveries/yesteryear-livery-turbo-linko-set.webp"
+          },
+          {
+            "id": "yesteryear-livery-nightplume-livery",
+            "name": "Nightplume - Livery",
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/liveries/yesteryear-livery-nightplume.webp"
+          },
+          {
+            "id": "yesteryear-livery-starbeat-rush-livery",
+            "name": "Starbeat Rush - Livery",
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/liveries/yesteryear-livery-starbeat-rush.webp"
+          }
+        ]
+      },
+      {
+        "category": "Paint",
+        "items": [
+          {
+            "id": "yesteryear-paint-painty-color-code-01",
+            "name": "Painty - Color Code 01",
+            "default": true,
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/liveries/paint-generic-18.webp"
+          },
+          {
+            "id": "yesteryear-paint-painty-color-code-02",
+            "name": "Painty - Color Code 02",
+            "price": 30000,
+            "currency": "Fons",
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/liveries/paint-generic-30.webp"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tide",
+    "categories": [
+      {
+        "category": "Livery",
+        "items": [
+          {
+            "id": "tide-livery-stock",
+            "name": "Stock",
+            "default": true,
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/liveries/livery-generic-02.webp"
+          },
+          {
+            "id": "tide-livery-petal-blaze-livery",
+            "name": "Petal Blaze - Livery",
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/liveries/tide-livery-petal-blaze.webp"
+          }
+        ]
+      },
+      {
+        "category": "Paint",
+        "items": [
+          {
+            "id": "tide-paint-painty-color-code-01",
+            "name": "Painty - Color Code 01",
+            "default": true,
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/liveries/paint-generic-22.webp"
+          },
+          {
+            "id": "tide-paint-painty-color-code-02",
+            "name": "Painty - Color Code 02",
+            "price": 75000,
+            "currency": "Fons",
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/liveries/tide-paint-painty-color-code-02.webp"
+          },
+          {
+            "id": "tide-paint-painty-color-code-03",
+            "name": "Painty - Color Code 03",
+            "price": 75000,
+            "currency": "Fons",
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/liveries/paint-generic-21.webp"
+          },
+          {
+            "id": "tide-paint-painty-color-code-04",
+            "name": "Painty - Color Code 04",
+            "price": 75000,
+            "currency": "Fons",
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/liveries/paint-generic-04.webp"
+          },
+          {
+            "id": "tide-paint-painty-color-code-05",
+            "name": "Painty - Color Code 05",
+            "price": 75000,
+            "currency": "Fons",
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/liveries/terrax-sirocco-paint-painty-color-code-01.webp"
+          }
+        ]
+      }
+    ]
   }
 ]

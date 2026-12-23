@@ -1,5 +1,31 @@
 [
   {
+    "id": "yesteryear",
+    "game_id": "vehicle013",
+    "brand_id": "landric",
+    "model": "Yesteryear",
+    "name": "Landric - Yesteryear",
+    "description": "Meticulously crafted by Landric with premium metal and leather, its lightweight, agile frame lets you roam the city with ease.",
+    "stats": {
+      "top_speed_kmh": 30,
+      "reverse_top_speed_kmh": null,
+      "acceleration": 3,
+      "shift_speed": 0,
+      "suspension_height": 1,
+      "suspension_damper": 1,
+      "handbrake": 0,
+      "braking_force": 3,
+      "durability": 4400,
+      "drivetrain": null,
+      "gears": null,
+      "price": 800000,
+      "currency": "Fons"
+    },
+    "image": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/other/yesteryear.png",
+    "modifications_id": "yesteryear",
+    "liveries_id": "yesteryear"
+  },
+  {
     "id": "terrax-iron-ogre",
     "game_id": "vehicle045",
     "brand_id": "terrax",
@@ -45,6 +71,30 @@
     },
     "image": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/other/miracle-float.png",
     "modifications_id": "miracle-float"
+  },
+  {
+    "id": "row-to-tomorrow",
+    "game_id": "vehicle055",
+    "brand_id": null,
+    "model": "Row to Tomorrow!",
+    "name": "Row to Tomorrow!",
+    "description": "A finely crafted little boat piloted by Mr. David, the Butler. Future models will feature a metal hull, an engine, and a safer enclosed cabin—a major leap in boat design!",
+    "stats": {
+      "top_speed_kmh": 45,
+      "reverse_top_speed_kmh": null,
+      "acceleration": 4,
+      "shift_speed": null,
+      "suspension_height": null,
+      "suspension_damper": null,
+      "handbrake": null,
+      "braking_force": null,
+      "durability": null,
+      "drivetrain": null,
+      "gears": null,
+      "price": 10000,
+      "currency": "Puka Stars"
+    },
+    "image": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/other/row-to-tomorrow.png"
   },
   {
     "id": "tomorrow-rush",
@@ -141,5 +191,29 @@
     "image": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/other/sirocco.png",
     "modifications_id": "terrax-sirocco",
     "liveries_id": "terrax-sirocco"
+  },
+  {
+    "id": "tide",
+    "game_id": "vehicle044",
+    "brand_id": null,
+    "model": "Tide",
+    "name": "Hikari's Tide",
+    "description": "Hikari's signature creation. Its distinctive design and powerful performance put you in command of the tides and waves.",
+    "stats": {
+      "top_speed_kmh": 108,
+      "reverse_top_speed_kmh": null,
+      "acceleration": 5,
+      "shift_speed": null,
+      "suspension_height": null,
+      "suspension_damper": null,
+      "handbrake": null,
+      "braking_force": null,
+      "durability": null,
+      "drivetrain": null,
+      "gears": null
+    },
+    "image": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/other/tide.png",
+    "modifications_id": "tide",
+    "liveries_id": "tide"
   }
 ]

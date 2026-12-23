@@ -3739,5 +3739,105 @@
         ]
       }
     ]
+  },
+  {
+    "id": "yesteryear",
+    "categories": [
+      {
+        "category": "Engine",
+        "items": [
+          {
+            "id": "yesteryear-engine-stock",
+            "name": "Stock",
+            "default": true,
+            "stats": {
+              "top_speed_kmh": 30,
+              "acceleration": 3,
+              "shift_speed": 0,
+              "suspension_height": 1,
+              "suspension_damper": 1,
+              "handbrake": 0,
+              "braking_force": 3
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/mods/engine-generic.webp"
+          }
+        ]
+      },
+      {
+        "category": "Attachment",
+        "items": [
+          {
+            "id": "yesteryear-attachment-stock",
+            "name": "Stock",
+            "default": true,
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/mods/stock-part-01.webp"
+          },
+          {
+            "id": "yesteryear-attachment-joyride-doggy",
+            "name": "Joyride Doggy",
+            "price": 50000,
+            "currency": "Fons",
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/mods/yesteryear-attachment-joyride-doggy.webp"
+          },
+          {
+            "id": "yesteryear-attachment-time-for-fries",
+            "name": "Time for Fries",
+            "price": 50000,
+            "currency": "Fons",
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/mods/yesteryear-attachment-time-for-fries.webp"
+          },
+          {
+            "id": "yesteryear-attachment-joyride-kitty",
+            "name": "Joyride Kitty",
+            "price": 50000,
+            "currency": "Fons",
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/mods/yesteryear-attachment-joyride-kitty.webp"
+          },
+          {
+            "id": "yesteryear-attachment-floral-ramble",
+            "name": "Floral Ramble",
+            "price": 50000,
+            "currency": "Fons",
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/mods/yesteryear-attachment-floral-ramble.webp"
+          },
+          {
+            "id": "yesteryear-attachment-ghostly-joyride",
+            "name": "Ghostly Joyride",
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/mods/yesteryear-attachment-ghostly-joyride.webp"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tide",
+    "categories": [
+      {
+        "category": "Engine",
+        "items": [
+          {
+            "id": "tide-engine-stock",
+            "name": "Stock",
+            "default": true,
+            "stats": {
+              "top_speed_kmh": 108,
+              "acceleration": 5
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/mods/engine-generic.webp"
+          },
+          {
+            "id": "tide-engine-horizon-ex01",
+            "name": "Horizon - EX01",
+            "price": 250000,
+            "currency": "Fons",
+            "stats": {
+              "top_speed_kmh": 116,
+              "acceleration": 5
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/mods/engine-generic.webp"
+          }
+        ]
+      }
+    ]
   }
 ]

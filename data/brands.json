@@ -17,10 +17,16 @@
     "description": "A century-old luxury sports car brand whose proudly soaring griffin emblem has become a symbol of noble status and ultimate luxury. Its high-performance racing cars are the darlings of Tempestas racers-every seasoned racer dreams of owning their very own Regalia!",
     "logo": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/brands/regalia-logo.png"
   },
-    {
+  {
     "id": "porsche",
     "name": "Porsche",
     "description": "Porsche is a German automobile manufacturer specializing in high-performance sports cars, SUVs, and sedans. Founded in 1931 by Ferdinand Porsche, the company has become synonymous with luxury, engineering excellence, and motorsport heritage. Porsche's iconic models, such as the 911 and the Cayenne, have earned a reputation for their precision engineering, distinctive design, and exhilarating driving experience.",
     "logo": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/brands/porsche-logo.png"
+  },
+  {
+    "id": "landric",
+    "name": "Landric",
+    "description": "A maker of classic bicycles built from premium metal and leather. Its Yesteryear is sold at the Ticking Back bike shop.",
+    "logo": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/brands/landric-logo.png"
   }
 ]
