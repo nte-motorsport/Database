@@ -55,6 +55,11 @@
         "image": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/avatars/edgar.png"
     },
     {
+        "id": "ellie",
+        "name": "Ellie",
+        "image": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/avatars/ellie.png"
+    },
+    {
         "id": "elyms",
         "name": "Elyms",
         "image": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/avatars/elyms.png"
@@ -113,6 +118,11 @@
         "id": "nanally",
         "name": "Nanally",
         "image": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/avatars/nanally.png"
+    },
+    {
+        "id": "nitsa",
+        "name": "Nitsa",
+        "image": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/avatars/nitsa.png"
     },
     {
         "id": "sakiri",
