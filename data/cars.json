@@ -92,6 +92,37 @@
     "modifications_id": "ori-lv01"
   },
   {
+    "id": "offline",
+    "game_id": "vehicle054",
+    "brand_id": null,
+    "model": "Offline",
+    "name": "Offline",
+    "description": "\"Leave the noise behind. Where to next?\" A versatile motorhome that balances power and comfort. Its off-white finish is simple and elegant, and it is equally at ease on a city commute or a long journey.",
+    "stats": {
+      "top_speed_kmh": 115,
+      "reverse_top_speed_kmh": 40,
+      "acceleration": 3,
+      "shift_speed": 3,
+      "suspension_height": 6,
+      "suspension_damper": 5,
+      "handbrake": 3,
+      "braking_force": 3,
+      "durability": 20850,
+      "drivetrain": "AWD",
+      "gears": 4
+    },
+    "influence": {
+      "brand": "Chevrolet",
+      "model": "G30 Winnebago",
+      "year": 1984,
+      "description": "A classic American Class C motorhome, built by Winnebago on the one-ton Chevrolet G30 cutaway van chassis. The van's cab and front end were kept, while the living quarters behind it were added by the motorhome maker. Its signature feature is the overhang above the cab, which hides an extra bed and leaves more floor space for a kitchen, a bathroom and a seating area. A 5.7-litre Chevrolet small-block V8 was a common choice for hauling all that weight. With its boxy body, striped sides and big \"W\" on the flank, it remains a nostalgic symbol of American road trips.",
+      "image": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/cars/influence/chevrolet-g30-winnebago.png"
+    },
+    "image": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/cars/offline.png",
+    "modifications_id": "offline",
+    "liveries_id": "offline"
+  },
+  {
     "id": "novus-c2000",
     "game_id": "vehicle007",
     "brand_id": "novus",
@@ -352,6 +383,39 @@
     "image": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/cars/novus-st79.png",
     "modifications_id": "novus-st79",
     "liveries_id": "novus-st79"
+  },
+  {
+    "id": "novus-sw01-rs",
+    "game_id": "vehicle027",
+    "brand_id": "novus",
+    "model": "SW01 RS",
+    "name": "Novus - SW01 RS",
+    "description": "A pioneer among high-performance station wagons. Its imposing looks and everyday practicality keep every trip free of worries.",
+    "stats": {
+      "top_speed_kmh": 168,
+      "reverse_top_speed_kmh": 40,
+      "acceleration": 7,
+      "shift_speed": 6,
+      "suspension_height": 6,
+      "suspension_damper": 6,
+      "handbrake": 0,
+      "braking_force": 3,
+      "durability": 17850,
+      "drivetrain": "AWD",
+      "gears": 4,
+      "price": 1000000,
+      "currency": "Fons"
+    },
+    "influence": {
+      "brand": "Audi",
+      "model": "RS6 Avant",
+      "year": 2021,
+      "description": "The fourth-generation RS6 Avant (C8) combines supercar pace with the practicality of a family estate. Its 4.0-litre twin-turbo V8 with a 48-volt mild-hybrid system produces 600 PS and 800 Nm, sent to all four wheels through quattro all-wheel drive. It reaches 100 km/h in about 3.6 seconds, yet still has room for five people and their luggage. The widened body shares only the front doors, roof and tailgate with the regular A6 Avant. It was also the first RS6 Avant officially sold in North America, where it arrived for the 2021 model year.",
+      "image": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/cars/influence/audi-rs6-avant.png"
+    },
+    "image": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/cars/novus-sw01-rs.png",
+    "modifications_id": "novus-sw01-rs",
+    "liveries_id": "novus-sw01-rs"
   },
   {
     "id": "regalia-griffin",

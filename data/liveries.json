@@ -1920,5 +1920,135 @@
         ]
       }
     ]
+  },
+  {
+    "id": "novus-sw01-rs",
+    "categories": [
+      {
+        "category": "Livery",
+        "items": [
+          {
+            "id": "novus-sw01-rs-livery-stock",
+            "name": "Stock",
+            "default": true,
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/liveries/livery-generic-02.webp"
+          },
+          {
+            "id": "novus-sw01-rs-livery-phantom-flame-livery",
+            "name": "Phantom Flame - Livery",
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/liveries/novus-sw01-rs-livery-phantom-flame.webp"
+          }
+        ]
+      },
+      {
+        "category": "Paint",
+        "items": [
+          {
+            "id": "novus-sw01-rs-paint-painty-color-code-01",
+            "name": "Painty - Color Code 01",
+            "default": true,
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/liveries/paint-generic-18.webp"
+          },
+          {
+            "id": "novus-sw01-rs-paint-painty-color-code-02",
+            "name": "Painty - Color Code 02",
+            "price": 56000,
+            "currency": "Fons",
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/liveries/paint-generic-19.webp"
+          },
+          {
+            "id": "novus-sw01-rs-paint-painty-color-code-03",
+            "name": "Painty - Color Code 03",
+            "price": 56000,
+            "currency": "Fons",
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/liveries/porsche-911-turbo-paint-silver-metallic.webp"
+          },
+          {
+            "id": "novus-sw01-rs-paint-painty-color-code-04",
+            "name": "Painty - Color Code 04",
+            "price": 56000,
+            "currency": "Fons",
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/liveries/porsche-taycan-turbo-gt-paint-club-blue.webp"
+          },
+          {
+            "id": "novus-sw01-rs-paint-painty-color-code-05",
+            "name": "Painty - Color Code 05",
+            "price": 56000,
+            "currency": "Fons",
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/liveries/paint-generic-12.webp"
+          },
+          {
+            "id": "novus-sw01-rs-paint-painty-color-code-06",
+            "name": "Painty - Color Code 06",
+            "price": 56000,
+            "currency": "Fons",
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/liveries/paint-generic-31.webp"
+          },
+          {
+            "id": "novus-sw01-rs-paint-painty-color-code-07",
+            "name": "Painty - Color Code 07",
+            "price": 56000,
+            "currency": "Fons",
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/liveries/porsche-911-turbo-paint-audrain-green-metallic.webp"
+          },
+          {
+            "id": "novus-sw01-rs-paint-painty-color-code-08",
+            "name": "Painty - Color Code 08",
+            "price": 56000,
+            "currency": "Fons",
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/liveries/paint-generic-16.webp"
+          },
+          {
+            "id": "novus-sw01-rs-paint-painty-color-code-09",
+            "name": "Painty - Color Code 09",
+            "price": 56000,
+            "currency": "Fons",
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/liveries/novus-sw01-rs-paint-painty-color-code-09.webp"
+          },
+          {
+            "id": "novus-sw01-rs-paint-painty-color-code-10",
+            "name": "Painty - Color Code 10",
+            "price": 56000,
+            "currency": "Fons",
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/liveries/novus-sw01-rs-paint-painty-color-code-10.webp"
+          },
+          {
+            "id": "novus-sw01-rs-paint-painty-color-code-11",
+            "name": "Painty - Color Code 11",
+            "price": 56000,
+            "currency": "Fons",
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/liveries/paint-generic-07.webp"
+          },
+          {
+            "id": "novus-sw01-rs-paint-painty-color-code-12",
+            "name": "Painty - Color Code 12",
+            "price": 56000,
+            "currency": "Fons",
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/liveries/porsche-911-turbo-paint-frozen-berry-metallic.webp"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "offline",
+    "categories": [
+      {
+        "category": "Livery",
+        "items": [
+          {
+            "id": "offline-livery-stock",
+            "name": "Stock",
+            "default": true,
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/liveries/livery-generic-02.webp"
+          },
+          {
+            "id": "offline-livery-outing-call",
+            "name": "Outing Call",
+            "icon": "https://cdn.jsdelivr.net/gh/nte-motorsport/Database@main/images/liveries/offline-livery-outing-call.webp"
+          }
+        ]
+      }
+    ]
   }
 ]
